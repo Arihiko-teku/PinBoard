@@ -1,0 +1,9 @@
+# Made by GitHub Uploader. Lines starting with # are notes.
+# System junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Build output. Remove the # in front of a line to stop uploading it:
+# build/
+# dist/
